@@ -45,7 +45,7 @@ CSS code for:
 
 ### AI Collaboration
 
-ChatGBT was used for debugging, determining the font and color code. 
+ChatGPT was used for debugging, determining the font and color code. 
 
 ## Author
 
